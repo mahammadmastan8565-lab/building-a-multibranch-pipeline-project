@@ -4,8 +4,13 @@ pipeline {
     stages {
         stage('Check Python') {
             steps {
-                echo 'Checking Python installation'
                 sh 'python3 --version'
+            }
+        }
+
+        stage('Run Python Application') {
+            steps {
+                sh 'python3 test.py'
             }
         }
     }
