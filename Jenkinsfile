@@ -1,9 +1,11 @@
 pipeline {
     agent any
+
     stages {
-        stage('Build') {
+        stage('Check Python') {
             steps {
-                echo 'Hello world!'
+                echo 'Checking Python installation'
+                sh 'python3 --version'
             }
         }
     }
